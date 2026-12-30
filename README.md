@@ -132,4 +132,3 @@ Newton은 양의 정부호 이차함수의 정확한 Hessian을 사용해 한 �
 Debian에서 `python run_experiments.py`의 요구사항 assert, `python -m pytest -q`의 7개 테스트,
 두 Jupyter 노트북의 셀 실행 및 형식 검증을 통과했다.
 정확한 측정값은 [outputs/results.json](outputs/results.json)에 있다.
-
